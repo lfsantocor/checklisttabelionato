@@ -150,6 +150,18 @@ header.compact .progress-wrap{margin-top:0;}
 .item textarea:focus{outline:2px solid var(--primary);outline-offset:1px;background:#fff;}
 .item textarea::placeholder{color:#A6B1B7;}
 .section.na-active .item{opacity:.4;pointer-events:none;}
+.share-card{background:#fff;border:1.5px dashed var(--line);border-radius:12px;margin:0 14px 14px;padding:14px 16px;}
+.share-card h2{font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--primary-dark);margin-bottom:4px;}
+.share-card p{font-size:12px;color:#5B6B74;line-height:1.45;margin-bottom:10px;}
+.share-card.on{border-style:solid;border-color:var(--warn);background:#FFFBF2;}
+.share-card select{width:100%;}
+.shared-banner{display:none;padding:12px 16px;border-bottom:1px solid var(--line);background:#FBF0DB;color:#6B4A12;font-size:12.5px;line-height:1.45;}
+.section.shared .shared-banner{display:block;}
+.section.shared .item{opacity:.4;pointer-events:none;}
+.shared-note{display:none;font-size:12px;color:#6B4A12;background:#FBF0DB;border-radius:6px;padding:7px 10px;margin-top:8px;}
+.item.shared .stamp-row,.item.shared textarea{display:none;}
+.item.shared .shared-note{display:block;}
+.item.shared{opacity:.55;}
 .section.na-active .na-toggle{pointer-events:auto;opacity:1;}
 
 .freetext{padding:14px 16px;}
@@ -193,7 +205,70 @@ header.compact .progress-wrap{margin-top:0;}
   .p-obs{font-size:10px;color:#333;margin:2px 0 0 14px;font-style:italic;}
   .p-free{font-size:11px;line-height:1.5;white-space:pre-wrap;border:1px solid #DBE1DD;border-radius:6px;padding:8px 10px;min-height:40px;}
 }
+
+/* ===== TEMA CGJ-ES (layout A) ===== */
+
+body,.field-row input,.field-row textarea,.field-row select,.item textarea,.footer-btn,.modal-actions button{font-family:'Inter',sans-serif;}
+h1,h2,h3{font-family:'Montserrat',sans-serif;}
+.tag,.field-row label,.subhead,.stamp,.radio-pill,.section-count,.section-head .num,.item .qnum,.progress-label,.modelo-badge,.autofill-note,.modal pre{font-family:'Montserrat',sans-serif;}
+.field-row label,.subhead{text-transform:uppercase;letter-spacing:.06em;font-size:10.5px;font-weight:700;color:var(--ink-soft);}
+.stamp,.radio-pill{font-weight:700;letter-spacing:.04em;}
+.item .question{font-size:14px;line-height:1.5;}
+header h1{font-family:'Montserrat',sans-serif;}
+header .header-top{max-height:260px;}
+header .eyebrow{max-width:82%;line-height:1.35;}
+.field-two{align-items:flex-end;}
+
+/* ===== LAYOUT A — fiel à capa (azul profundo + fita + faixa) ===== */
+:root{--bg:#E8EFFB;--ink:#0E1D3C;--ink-soft:#5B6B88;--primary:#1747A6;--primary-dark:#0A2A6E;--header-grad-top:#1450BD;--accent-line:#F36FB1;--line:#DAE4F4;--radius:20px;--ok:#2E9A6B;--ok-bg:#E1F5EC;--alert:#D1403A;--alert-bg:#FDE9E7;--warn:#C98A1B;--warn-bg:#FFF3D6;}
+body{background:linear-gradient(180deg,#DDE9FB 0,#E8EFFB 260px,#E8EFFB 100%);}
+header{background:radial-gradient(90% 160% at 100% 0%,#1F63D6 0%,rgba(31,99,214,0) 60%),linear-gradient(180deg,#0F3C96 0%,#0A2A6E 100%);padding:22px 18px 26px;border-radius:0 0 28px 28px;overflow:hidden;box-shadow:0 10px 30px rgba(10,42,110,.28);}
+header::before{content:"";position:absolute;right:-10px;top:-6px;width:190px;height:120%;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20300%20180%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%3E%0A%3Cpath%20d%3D%22M120%20-30%20C%20190%2010%20250%2060%20330%20120%22%20stroke%3D%22%234F9BFF%22%20stroke-width%3D%2215%22%20opacity%3D%22.95%22/%3E%0A%3Cpath%20d%3D%22M141%20-34%20C%20212%206%20272%2056%20352%20116%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%2215%22/%3E%0A%3Cpath%20d%3D%22M162%20-38%20C%20233%202%20293%2052%20373%20112%22%20stroke%3D%22%23F36FB1%22%20stroke-width%3D%2215%22/%3E%3C/svg%3E") no-repeat right top/contain;pointer-events:none;}
+header::after{left:0;right:0;bottom:0;height:5px;background:linear-gradient(90deg,#4F9BFF 0%,#fff 50%,#F36FB1 100%);}
+header>*{position:relative;z-index:1;}
+header .logo-box{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:14px;width:48px;height:48px;}
+header .eyebrow{color:#FF9BCB;font-family:'Montserrat',sans-serif;font-weight:700;font-size:10px;letter-spacing:.12em;}
+header h1{font-size:16px;font-weight:800;text-transform:uppercase;letter-spacing:.01em;line-height:1.2;margin-top:8px;}
+.modelo-badge{background:#DCEBFA;color:#0A2A6E;border:none;border-radius:8px;padding:5px 12px;font-weight:700;font-size:10.5px;margin-top:10px;}
+.progress-bar{height:8px;background:rgba(255,255,255,.2);border-radius:8px;}
+.progress-fill{background:linear-gradient(90deg,#F36FB1,#8FC2FF);border-radius:8px;}
+.progress-label{color:#CFE0FF;font-weight:600;font-size:10.5px;}
+.unit-card,.section,.share-card{border:none;box-shadow:0 8px 28px rgba(10,42,110,.09);}
+.unit-card{border-radius:var(--radius);padding:20px 18px;}
+.unit-card h2.tag{color:#F36FB1;font-weight:800;font-size:11px;letter-spacing:.12em;padding-left:10px;border-left:4px solid #F36FB1;margin-bottom:16px;}
+.field-row input,.field-row textarea,.field-row select{background:#F5F8FE;border:1.5px solid #DAE4F4;border-radius:12px;padding:11px 12px;}
+.field-row input:focus,.field-row textarea:focus,.field-row select:focus{outline:none;border-color:#1747A6;box-shadow:0 0 0 4px rgba(23,71,166,.14);background:#fff;}
+.chip{border-radius:22px;border-color:#DAE4F4;background:#F5F8FE;font-weight:500;}
+.chip.on,.radio-pill.on{background:#0A2A6E;border-color:#0A2A6E;color:#fff;}
+.radio-pill{border-radius:12px;background:#F5F8FE;}
+.section{border-radius:var(--radius);}
+.section-head{padding:16px 18px;background:#fff;}
+.section-head .num{background:#0A2A6E;color:#fff;border-radius:11px;font-weight:800;font-size:12px;padding:6px 9px;}
+.section.open .section-head .num{background:#F36FB1;}
+.section-head h2{font-size:14px;font-weight:700;color:#0A2A6E;}
+.section-count{background:#E8EFFB;color:#0A2A6E;border-radius:20px;padding:4px 10px;font-weight:700;}
+.section.open .section-head{background:linear-gradient(90deg,#F2F7FF,#fff);}
+.item{padding:16px 18px;border-bottom:1px dashed #DAE4F4;}
+.item .qnum{color:#F36FB1;font-weight:800;font-size:12px;}
+.stamp{border-radius:12px;background:#F5F8FE;border:2px solid #DAE4F4;padding:11px 6px;}
+.stamp.sel-sim{background:var(--ok);border-color:var(--ok);color:#fff;box-shadow:0 6px 14px rgba(46,154,107,.35);}
+.stamp.sel-nao{background:var(--alert);border-color:var(--alert);color:#fff;box-shadow:0 6px 14px rgba(209,64,58,.35);}
+.stamp.sel-prej{background:var(--warn);border-color:var(--warn);color:#fff;box-shadow:0 6px 14px rgba(201,138,27,.35);}
+.item textarea{background:#F5F8FE;border-radius:12px;border:1.5px solid #DAE4F4;}
+.share-card{border-radius:var(--radius);margin:0 14px 14px;background:linear-gradient(135deg,#fff,#FFF3F9);border:1.5px dashed #F4B3D4;}
+.share-card h2{color:#C42F82;font-weight:800;letter-spacing:.08em;}
+.share-card.on{background:#FFF8E6;border-color:var(--warn);}
+.shared-banner,.shared-note{border-radius:10px;}
+.footer-bar{background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-top:none;border-radius:22px 22px 0 0;box-shadow:0 -10px 30px rgba(10,42,110,.14);padding:12px 16px 14px;}
+.footer-bar::before{content:"";position:absolute;left:22px;right:22px;top:0;height:3px;border-radius:3px;background:linear-gradient(90deg,#4F9BFF,#fff,#F36FB1);}
+.footer-btn{border-radius:14px;font-family:'Montserrat',sans-serif;font-weight:700;letter-spacing:.03em;padding:14px;}
+.footer-btn.primary{background:linear-gradient(135deg,#1A56C9,#0A2A6E);box-shadow:0 8px 18px rgba(10,42,110,.35);}
+.footer-btn.ghost{background:#E8EFFB;color:#0A2A6E;}
+.modal{border-radius:24px 24px 0 0;}
+
+
 </style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap">
 </head>
 <body>
 
@@ -247,6 +322,12 @@ header.compact .progress-wrap{margin-top:0;}
   <div class="field-row" style="margin-top:14px;"><label>Data da correição</label><input id="f-data" type="date"></div>
 </div>
 
+<div class="share-card" id="share-card">
+  <h2>Funciona no mesmo local de outra serventia?</h2>
+  <p>Se esta serventia (ex.: cartório de distrito) funciona no mesmo imóvel e com o mesmo atendimento de outra da comarca, escolha-a abaixo. Os blocos 01 e 02 e os itens de afixação de dizeres e de prevenção ao assédio ficam como <b>Prejudicado</b>, com remissão à serventia escolhida.</p>
+  <select id="f-share" onchange="onShareChange(this.value)"></select>
+</div>
+
 <div id="sections"></div>
 
 <div class="footer-bar">
@@ -287,13 +368,13 @@ const STATUS = ['Titular','Interino','Interventor'];
 
 // prej:true => acrescenta o botão "Prejudicado"
 const SECTIONS = [
-  { id:'s1', num:'01', title:'Características do Imóvel', items:[
+  { id:'s1', num:'01', title:'Características do Imóvel', shareable:true, shareText:'o imóvel', items:[
     {id:'q1', prej:false, q:'As instalações da sede do Cartório são adequadas para o atendimento ao público, com fácil acesso e de confortável estada (bem arejado, equipado com cadeiras e sistema de climatização adequado), inclusive para pessoas idosas, gestantes e/ou com deficiência, possuindo banheiros adaptados a esse público?'},
     {id:'q2', prej:false, q:'Dispõe de licenças e alvarás para funcionamento, seja do ente municipal, seja o expedido pelo Corpo de Bombeiros Militar, bem assim de material de segurança contra incêndio e pânico? (art. 26, II, d, do CN).'},
     {id:'q3', prej:false, q:'As instalações possuem todos os elementos de identificação do serviço delegado, a saber: a) nome oficial do cartório e a natureza dos serviços; b) horário de funcionamento e c) telefones de contato?'},
     {id:'q4', prej:false, q:'As acomodações da Serventia propiciam segurança ao arquivamento de livros e documentos?'},
   ]},
-  { id:'s2', num:'02', title:'Prestação do Serviço Delegado', items:[
+  { id:'s2', num:'02', title:'Prestação do Serviço Delegado', shareable:true, shareText:'o atendimento ao público', items:[
     {id:'q5', prej:true, q:'Existe sistema de distribuição de senhas, considerando o porte do cartório (art. 26, III, d, do CN).'},
     {id:'q6', prej:false, q:'As tabelas de emolumentos e os cartazes informativos da gratuidade dos serviços e do selo digital, encontram-se afixados em local visível, de fácil leitura e acesso ao público (art. 26, III, f, do CN).'},
     {id:'q7', prej:false, q:'São mantidos na serventia e disponibilizados a qualquer interessado, assim que solicitado, as leis, regulamentos, resoluções, provimentos, regimentos e demais atos pertinentes à atividade, incluindo exemplar atualizado do Código de Ética e de Conduta das serventias extrajudiciais do ES (art. 30, IV, da Lei nº 8.935/94 c/c art. 22, § único, do CN; art. 3º do Provimento 07/2024 CGJES).'},
@@ -313,8 +394,8 @@ const SECTIONS = [
     {id:'q15', prej:false, q:'Existência e regularidade do Livro de Visitas e Correições? (Código Nacional de Normas da Corregedoria Nacional de Justiça do CNJ, art. 185, I)'},
     {id:'q16', prej:false, q:'Existência e regularidade do Livro Diário Auxiliar da Receita e da Despesa? (Artigo 185 e seguintes do Código Nacional de Normas da Corregedoria do CNJ)?'},
     {id:'q17', prej:true, q:'Existência e regularidade do Livro Controle do Depósito Prévio, nos cartórios cujo serviço o admitam? (Artigo 185 e seguintes do Código Nacional de Normas da Corregedoria do CNJ)?'},
-    {id:'q18', prej:false, q:'Os dizeres constantes do art. 18 do Prov. 040/2011-CGJ estão afixados nas instalações da Serventia? "EXIJA QUE NO DOCUMENTO E NO RECIBO FINAL CONSTE O NÚMERO DO SELO DIGITAL UTILIZADO" e "CONSULTE A AUTENTICIDADE DO SELO DIGITAL EM WWW.TJES.JUS.BR"'},
-    {id:'q19', prej:false, q:'A serventia atende às diretrizes de prevenção ao assédio moral, sexual e à discriminação e de apoio à proteção da mulher (Decisão/Ofício 3351192-CGJES; Resolução CNJ nº 351/2020): instituiu Código de Conduta Interno vedando tais práticas entre delegatário(a), substitutos, escreventes, prepostos e colaboradores; dispõe de canal interno de denúncias com confidencialidade e proteção contra retaliações; e capacitou a equipe quanto à Campanha "Sinal Vermelho contra a Violência Doméstica", apta a prestar acolhimento inicial e a acionar os órgãos competentes?'},
+    {shareable:true, id:'q18', prej:false, q:'Os dizeres constantes do art. 18 do Prov. 040/2011-CGJ estão afixados nas instalações da Serventia? "EXIJA QUE NO DOCUMENTO E NO RECIBO FINAL CONSTE O NÚMERO DO SELO DIGITAL UTILIZADO" e "CONSULTE A AUTENTICIDADE DO SELO DIGITAL EM WWW.TJES.JUS.BR"'},
+    {shareable:true, id:'q19', prej:false, q:'A serventia atende às diretrizes de prevenção ao assédio moral, sexual e à discriminação e de apoio à proteção da mulher (Decisão/Ofício 3351192-CGJES; Resolução CNJ nº 351/2020): instituiu Código de Conduta Interno vedando tais práticas entre delegatário(a), substitutos, escreventes, prepostos e colaboradores; dispõe de canal interno de denúncias com confidencialidade e proteção contra retaliações; e capacitou a equipe quanto à Campanha "Sinal Vermelho contra a Violência Doméstica", apta a prestar acolhimento inicial e a acionar os órgãos competentes?'},
   ]},
   { id:'s5', num:'05', title:'Certidões Negativas', items:[
     {id:'q20', prej:false, q:'Apresentou Certidão Negativa de Débitos ou Positiva com efeitos de negativa (CTN, art. 206) perante a Fazenda Pública Municipal pelo CPF do Delegatário e pelo CNPJ da Serventia?'},
@@ -380,18 +461,64 @@ let state = {
   unit:{ comarca:'', juiz:'', cns:'', identificacao:'', endereco:'', telefones:'', atribuicoes:[], responsavel:'', status:'', substituto:'', semSub:false, data:'' },
   answers:{},  // qId -> { resp, obs }
   na:{},       // sectionId -> bool
-  sugestoes:''
+  sugestoes:'',
+  sharedWith:''   // serventia com a qual divide imóvel/atendimento
 };
 let saveTimer=null;
 const UNIT_KEYS=['identificacao','juiz','cns','endereco','telefones','responsavel','substituto','data'];
 
 /* ============ PROGRESSO ============ */
-function isSectionDisabled(sec){ return !!(sec.na && state.na[sec.id]); }
+function isShared(){ return !!state.sharedWith; }
+function isSectionShared(sec){ return !!(sec.shareable && isShared()); }
+function isItemShared(it){ return !!(it.shareable && isShared()); }
+function isSectionDisabled(sec){ return !!(sec.na && state.na[sec.id]) || isSectionShared(sec); }
+function disabledText(sec){
+  if(isSectionShared(sec)) return 'Prejudicado — '+sec.shareText+' funciona no mesmo local da serventia ('+state.sharedWith+'); aplica-se o apurado na correição daquela serventia.';
+  return 'Tópico desconsiderado — '+sec.na.label;
+}
+function answerOf(it){
+  if(isItemShared(it)) return {resp:'Prejudicado', obs:'Aplica-se o apurado na serventia ('+state.sharedWith+'), que funciona no mesmo local.'};
+  return state.answers[it.id]||{};
+}
+function buildShareOptions(){
+  const sel=document.getElementById('f-share');
+  const c=state.unit.comarca;
+  if(!c){ sel.innerHTML='<option value="">— Selecione a comarca primeiro —</option>'; sel.disabled=true; return; }
+  sel.disabled=false;
+  const list=SERVENTIAS.filter(s=>s.m===c && s.d!==state.unit.identificacao);
+  sel.innerHTML='<option value="">— Não: preencher os blocos normalmente —</option>'+
+    list.map(s=>opt(s.d,s.d,s.d===state.sharedWith)).join('');
+}
+function applyShared(){
+  const on=isShared();
+  document.getElementById('share-card').classList.toggle('on',on);
+  SECTIONS.forEach(sec=>{
+    const el=document.getElementById(sec.id); if(!el) return;
+    if(sec.shareable){
+      el.classList.toggle('shared',on);
+      const b=document.getElementById('sh-'+sec.id);
+      if(b) b.textContent=on?disabledText(sec):'';
+    }
+    (sec.items||[]).forEach(it=>{
+      if(!it.shareable) return;
+      const ie=document.getElementById('item-'+it.id); if(!ie) return;
+      ie.classList.toggle('shared',on);
+      const n=ie.querySelector('.shared-note');
+      if(n) n.textContent=on?'Prejudicado — aplica-se o apurado na serventia ('+state.sharedWith+').':'';
+    });
+  });
+  applyOpenState();
+}
+function onShareChange(val){
+  state.sharedWith=val;
+  applyShared(); updateProgress(); scheduleSave();
+}
 function countAnswerable(){
   let total=0, done=0;
   SECTIONS.forEach(sec=>{
     if(sec.free || isSectionDisabled(sec)) return;
     (sec.items||[]).forEach(it=>{
+      if(isItemShared(it)) return;
       total++;
       const a=state.answers[it.id];
       if(a && a.resp) done++;
@@ -412,9 +539,10 @@ function updateProgress(){
     if(sec.free) return;
     const el=document.getElementById('count-'+sec.id);
     if(!el) return;
-    if(isSectionDisabled(sec)){ el.textContent='N/A'; return; }
-    const ans=(sec.items||[]).filter(it=>state.answers[it.id]&&state.answers[it.id].resp).length;
-    el.textContent=`${ans}/${(sec.items||[]).length}`;
+    if(isSectionDisabled(sec)){ el.textContent=isSectionShared(sec)?'Prejud.':'N/A'; return; }
+    const its=(sec.items||[]).filter(it=>!isItemShared(it));
+    const ans=its.filter(it=>state.answers[it.id]&&state.answers[it.id].resp).length;
+    el.textContent=`${ans}/${its.length}`;
   });
 }
 
@@ -442,6 +570,7 @@ function onComarcaChange(val){
   state.unit.identificacao=''; state.unit.cns=''; state.unit.endereco='';
   state.unit.telefones=''; state.unit.responsavel=''; state.unit.substituto='';
   state.unit.status=''; state.unit.atribuicoes=[];
+  state.sharedWith=''; buildShareOptions(); applyShared();
   buildIdentOptions(val,'');
   ['identificacao','cns','endereco','telefones','responsavel','substituto'].forEach(k=>{document.getElementById('f-'+k).value='';});
   renderAtribuicoes(); renderStatus();
@@ -471,6 +600,8 @@ function applyRecord(rec){
   document.getElementById('f-telefones').value=u.telefones;
   document.getElementById('f-responsavel').value=u.responsavel;
   document.getElementById('f-substituto').value=u.substituto;
+  if(state.sharedWith===u.identificacao) state.sharedWith='';
+  buildShareOptions(); applyShared();
   renderAtribuicoes(); renderStatus();
   document.getElementById('autofill-note').style.display='block';
   updateProgress(); scheduleSave();
@@ -536,7 +667,7 @@ function renderSections(){
         <span class="chevron">›</span>
       </div>
       <div class="section-body">
-        ${noteHtml}${naHtml}
+        ${noteHtml}${naHtml}${sec.shareable?`<div class="shared-banner" id="sh-${sec.id}"></div>`:''}
         ${sec.items.map(renderItem).join('')}
       </div>
     </div>`;
@@ -557,6 +688,7 @@ function renderItem(it){
     <div class="question"><span class="qnum">${num}.</span>${it.q}</div>
     <div class="stamp-row">${stamps}</div>
     <textarea placeholder="Observações" oninput="setObs('${it.id}',this.value)">${a.obs||''}</textarea>
+    ${it.shareable?'<div class="shared-note"></div>':''}
   </div>`;
 }
 
@@ -644,7 +776,7 @@ function loadState(){
     const raw=localStorage.getItem(STORAGE_KEY);
     if(raw){
       const loaded=JSON.parse(raw);
-      state=Object.assign({unit:{},answers:{},na:{},sugestoes:''},loaded);
+      state=Object.assign({unit:{},answers:{},na:{},sugestoes:'',sharedWith:''},loaded);
       state.unit=Object.assign({atribuicoes:[],semSub:false,status:''},state.unit);
       if(!Array.isArray(state.unit.atribuicoes)) state.unit.atribuicoes=[];
     }
@@ -665,18 +797,19 @@ function loadState(){
     }
   });
   const sug=document.getElementById('sugestoes'); if(sug) sug.value=state.sugestoes||'';
+  buildShareOptions(); applyShared();
   applyOpenState();
   updateProgress();
 }
 function confirmReset(){
   if(confirm('Iniciar nova correição? Os dados atuais desta tela serão substituídos.')){
-    state={unit:{comarca:'',juiz:'',cns:'',identificacao:'',endereco:'',telefones:'',atribuicoes:[],responsavel:'',status:'',substituto:'',semSub:false,data:''},answers:{},na:{},sugestoes:''};
+    state={unit:{comarca:'',juiz:'',cns:'',identificacao:'',endereco:'',telefones:'',atribuicoes:[],responsavel:'',status:'',substituto:'',semSub:false,data:''},answers:{},na:{},sugestoes:'',sharedWith:''};
     localStorage.setItem(STORAGE_KEY,JSON.stringify(state));
     UNIT_KEYS.forEach(key=>{ document.getElementById('f-'+key).value=''; });
     document.getElementById('sem-sub').classList.remove('on');
     buildComarcaOptions(); buildIdentOptions('','');
     document.getElementById('autofill-note').style.display='none';
-    renderAtribuicoes(); renderStatus(); renderSections();
+    renderAtribuicoes(); renderStatus(); renderSections(); buildShareOptions(); applyShared();
     const sug=document.getElementById('sugestoes'); if(sug) sug.value='';
     openSections=new Set(['s1']); applyOpenState(); updateProgress();
   }
@@ -706,15 +839,16 @@ function buildReportText(){
   L.push(`Responsável: ${u.responsavel||'-'}`);
   L.push(`Status do exercício: ${u.status||'-'}`);
   L.push(`Substituto Legal: ${u.semSub?'Não existe Substituto Legal':(u.substituto||'-')}`);
+  if(isShared()) L.push(`Funciona no mesmo local da serventia: ${state.sharedWith}`);
   L.push(`Data da correição: ${u.data||'-'}`);
   L.push('');
   SECTIONS.forEach(sec=>{
     L.push(`${sec.num}. ${sec.title.toUpperCase()}`);
     L.push('-'.repeat(40));
     if(sec.free){ L.push(state.sugestoes && state.sugestoes.trim() ? state.sugestoes : '(não preenchido)'); L.push(''); return; }
-    if(isSectionDisabled(sec)){ L.push('Tópico desconsiderado — '+sec.na.label); L.push(''); return; }
+    if(isSectionDisabled(sec)){ L.push(disabledText(sec)); L.push(''); return; }
     sec.items.forEach(it=>{
-      const a=state.answers[it.id]||{};
+      const a=answerOf(it);
       const num=it.id.replace('q','');
       L.push(`${num}. ${it.q}`);
       L.push(`   Situação: ${respLabel(a)}`);
@@ -756,14 +890,15 @@ function buildPrint(){
      `<b>Atribuições:</b> ${u.atribuicoes.length?esc(u.atribuicoes.join('; ')):'—'}<br>`+
      `<b>Responsável:</b> ${esc(u.responsavel)||'—'} &nbsp;|&nbsp; <b>Status:</b> ${esc(u.status)||'—'}<br>`+
      `<b>Substituto Legal:</b> ${u.semSub?'Não existe Substituto Legal':(esc(u.substituto)||'—')}<br>`+
+     (isShared()?`<b>Funciona no mesmo local da serventia:</b> ${esc(state.sharedWith)}<br>`:'')+
      `<b>Data da correição:</b> ${esc(u.data)||'—'}`+
      `</div>`;
   SECTIONS.forEach(sec=>{
     h+=`<div class="p-sec">${sec.num}. ${esc(sec.title)}</div>`;
     if(sec.free){ h+=`<div class="p-free">${esc(state.sugestoes)||'—'}</div>`; return; }
-    if(isSectionDisabled(sec)){ h+=`<div class="p-q"><i>Tópico desconsiderado — ${esc(sec.na.label)}</i></div>`; return; }
+    if(isSectionDisabled(sec)){ h+=`<div class="p-q"><i>${esc(disabledText(sec))}</i></div>`; return; }
     sec.items.forEach(it=>{
-      const a=state.answers[it.id]||{};
+      const a=answerOf(it);
       const num=it.id.replace('q','');
       h+=`<div class="p-q"><span class="n">${num}.</span> ${esc(it.q)} <span class="p-badge ${badgeClass(a.resp)}">${a.resp||'não respondido'}</span>`;
       if(a.obs && a.obs.trim()) h+=`<div class="p-obs">Obs: ${esc(a.obs)}</div>`;
@@ -807,6 +942,7 @@ async function exportDOCX(){
     kids.push(info('Responsável',u.responsavel));
     kids.push(info('Status do exercício',u.status));
     kids.push(info('Substituto Legal',u.semSub?'Não existe Substituto Legal':u.substituto));
+    if(isShared()) kids.push(info('Funciona no mesmo local da serventia',state.sharedWith));
     kids.push(info('Data da correição',u.data));
     kids.push(P([run('')],{spacing:{after:120}}));
     const colorFor=r=>r==='Sim'?'2C6247':r==='Não'?'8F2E23':r==='Prejudicado'?'8A6220':'5B6B74';
@@ -814,9 +950,9 @@ async function exportDOCX(){
       kids.push(P([run(sec.num+'. '+sec.title,{bold:true,size:22,color:'152F44'})],
         {spacing:{before:200,after:80},border:{bottom:{color:'234E70',space:1,style:BorderStyle.SINGLE,size:6}}}));
       if(sec.free){ kids.push(P([run(state.sugestoes||'—')])); return; }
-      if(isSectionDisabled(sec)){ kids.push(P([run('Tópico desconsiderado — '+sec.na.label,{italics:true,color:'5B6B74'})])); return; }
+      if(isSectionDisabled(sec)){ kids.push(P([run(disabledText(sec),{italics:true,color:'5B6B74'})])); return; }
       sec.items.forEach(it=>{
-        const a=state.answers[it.id]||{};
+        const a=answerOf(it);
         const num=it.id.replace('q','');
         kids.push(P([run(num+'. ',{bold:true,color:'234E70'}),run(it.q)],{spacing:{after:20}}));
         kids.push(P([run('Situação: ',{bold:true}),run(a.resp||'não respondido',{bold:true,color:colorFor(a.resp)})],{spacing:{after:a.obs&&a.obs.trim()?20:120}}));
