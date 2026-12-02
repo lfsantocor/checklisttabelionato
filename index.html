@@ -267,6 +267,10 @@ header h1{font-size:16px;font-weight:800;text-transform:uppercase;letter-spacing
 .modal{border-radius:24px 24px 0 0;}
 
 
+/* botões de 3 opções (Sim / Não / Prejudicado): cabem na largura do celular */
+.stamp{min-width:0;white-space:nowrap;}
+.stamp-row:has(.stamp:nth-child(3)) .stamp{font-size:10.5px;letter-spacing:.01em;padding-left:3px;padding-right:3px;}
+@media (max-width:360px){.stamp-row:has(.stamp:nth-child(3)) .stamp{font-size:9.5px;letter-spacing:0;}}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap">
 </head>
